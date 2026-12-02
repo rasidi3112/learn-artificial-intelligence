@@ -1,59 +1,98 @@
 /* ==========================================================================
-   Belajar AI: editorial stylesheet
-   Paper and ink, one accent colour, hairline rules. Serif for reading,
-   sans for interface, mono for metadata.
+   Belajar AI: navy & gold stylesheet
+   White pages, navy headings and icon tiles, gold for actions and accents,
+   rounded cards with soft shadows. One typeface: Plus Jakarta Sans.
    ========================================================================== */
 
 :root {
-    --paper: #f7f5f0;
-    --paper-sunk: #efece4;
-    --surface: #fcfbf8;
-    --ink: #171614;
-    --ink-2: #3f3c36;
-    --muted: #6a665d;
-    --rule: #dcd7cb;
-    --rule-soft: #e8e4da;
-    --accent: #a3341c;
-    --accent-ink: #fdf8f5;
-    --accent-soft: #f4e4dd;
-    --good: #2f6b45;
-    --good-soft: #e2ede4;
-    --bad: #a3341c;
-    --bad-soft: #f4e4dd;
-    --focus: #1f5fbf;
-    --shadow: 0 1px 0 rgba(23, 22, 20, 0.04), 0 12px 32px -18px rgba(23, 22, 20, 0.28);
+    /* Palette */
+    --navy-950: #04123a;
+    --navy-900: #06184a;
+    --navy-800: #0a2463;
+    --navy-700: #0f3488;
+    --navy-600: #1a4fc2;
+    --sky-50: #f3f8fd;
+    --sky-100: #e7f1fc;
+    --sky-200: #cfe2f7;
+    --gold-500: #f7b500;
+    --gold-400: #ffc629;
+    --gold-100: #fff4d1;
 
-    --serif: 'Fraunces', 'Iowan Old Style', 'Palatino Linotype', Georgia, 'Noto Serif', serif;
-    --sans: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Hiragino Sans', 'PingFang SC', 'Apple SD Gothic Neo', sans-serif;
-    --mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    /* Roles (motion.js and the share card read --ink, --accent and friends: keep them literal colours) */
+    --paper: #ffffff;
+    --paper-sunk: #f3f8fd;
+    --surface: #ffffff;
+    --ink: #0d1b3a;
+    --ink-2: #46526d;
+    --muted: #6c7791;
+    --rule: #e0e8f3;
+    --rule-soft: #edf2f9;
+    --title: #0a2463;
+    --tile: #0a2463;
+    --tile-hover: #0f3488;
+    --link: #1a4fc2;
+    --gold-text: #8a6200;
+    --accent: #f7b500;
+    --accent-ink: #06184a;
+    --accent-soft: #fff4d1;
+    --good: #1c7f46;
+    --good-soft: #e3f5ea;
+    --bad: #c62828;
+    --bad-soft: #fdecec;
+    --focus: #1a4fc2;
+    --shadow-sm: 0 1px 2px rgba(10, 36, 99, .05), 0 3px 10px rgba(10, 36, 99, .05);
+    --shadow: 0 10px 30px rgba(10, 36, 99, .09);
+    --shadow-lg: 0 22px 60px rgba(10, 36, 99, .18);
+    --hero-bg: linear-gradient(180deg, #d4e8fb 0%, #e9f3fd 45%, #f6faff 82%, #ffffff 100%);
+
+    --sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Hiragino Sans', 'PingFang SC', 'Apple SD Gothic Neo', sans-serif;
+    --serif: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Hiragino Sans', 'PingFang SC', 'Apple SD Gothic Neo', sans-serif;
+    --mono: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Hiragino Sans', 'PingFang SC', 'Apple SD Gothic Neo', sans-serif;
 
     --measure: 68ch;
-    --gutter: clamp(16px, 4vw, 40px);
-    --maxw: 1180px;
-    --radius: 2px;
+    --gutter: clamp(16px, 3vw, 24px);
+    --maxw: 1240px;
+    --header-h: 78px;
+    --radius: 12px;
+    --r-lg: 24px;
+    --r: 18px;
+    --r-sm: 12px;
     --ease: cubic-bezier(.2, .7, .2, 1);
 
     color-scheme: light;
 }
 
 body.dark-mode {
-    --paper: #141311;
-    --paper-sunk: #1b1a17;
-    --surface: #1d1c19;
-    --ink: #eeeae1;
-    --ink-2: #cdc8bc;
-    --muted: #9b968b;
-    --rule: #34312b;
-    --rule-soft: #2a2824;
-    --accent: #e27b5c;
-    --accent-ink: #1a0f0b;
-    --accent-soft: #3a231b;
-    --good: #82c098;
-    --good-soft: #1d2f23;
-    --bad: #e27b5c;
-    --bad-soft: #3a231b;
-    --focus: #8db4ff;
-    --shadow: 0 1px 0 rgba(0, 0, 0, 0.3), 0 16px 40px -20px rgba(0, 0, 0, 0.7);
+    --sky-50: #0a1d4d;
+    --sky-100: #11296a;
+    --sky-200: #1d3c86;
+    --gold-100: rgba(255, 198, 41, .12);
+
+    --paper: #061336;
+    --paper-sunk: #081a45;
+    --surface: #0b1f52;
+    --ink: #e9eefb;
+    --ink-2: #b9c5e3;
+    --muted: #8d9cc4;
+    --rule: #1c3170;
+    --rule-soft: #142863;
+    --title: #ffffff;
+    --tile: #1a4fc2;
+    --tile-hover: #2a60d8;
+    --link: #9dbcff;
+    --gold-text: #ffc629;
+    --accent: #ffc629;
+    --accent-ink: #06184a;
+    --accent-soft: #3a3517;
+    --good: #5fd08b;
+    --good-soft: #0f3a2a;
+    --bad: #ff8a80;
+    --bad-soft: #3d1a2a;
+    --focus: #ffc629;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, .25), 0 3px 10px rgba(0, 0, 0, .2);
+    --shadow: 0 12px 32px rgba(0, 0, 0, .35);
+    --shadow-lg: 0 22px 60px rgba(0, 0, 0, .5);
+    --hero-bg: linear-gradient(180deg, #0c2a72 0%, #0a2160 45%, #07184a 82%, #061336 100%);
     color-scheme: dark;
 }
 
@@ -64,11 +103,6 @@ html:is(:lang(ar), :lang(hi), :lang(zh), :lang(ja), :lang(ko)) {
 
 html:is(:lang(ar), :lang(hi), :lang(zh), :lang(ja), :lang(ko)) :is(.kicker, .stat-label, .hero-facts dt, .lesson-pill, .lesson-kicker, .quiz-counter, .form-label, .leaderboard-table th, .lesson-status, .option-feedback) {
     letter-spacing: 0;
-}
-
-/* Fraunces: a softened display cut for headings and figures, the plain text cut for reading */
-:is(.section-title, .modal-title, .stat-value, .hero-facts dd, .lesson-num, .result-score, .profile-facts dd) {
-    font-variation-settings: 'SOFT' 50;
 }
 
 /* ---------- Base ---------- */
