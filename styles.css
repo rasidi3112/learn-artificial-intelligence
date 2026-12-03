@@ -4007,3 +4007,124 @@ h4 {
     color: var(--muted);
     font-size: .84rem;
 }
+
+/* ---------- Quiz ---------- */
+
+.quiz-counter {
+    display: inline-flex;
+    padding: 6px 13px;
+    border-radius: 999px;
+    background: var(--gold-500);
+    color: var(--navy-900);
+    font-family: var(--sans);
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: .08em;
+}
+
+.question {
+    color: var(--title);
+    font-family: var(--sans);
+    font-size: clamp(1.3rem, 2.6vw, 1.75rem);
+    font-weight: 800;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+}
+
+.options {
+    gap: 10px;
+    border: 0;
+}
+
+.option {
+    padding: 14px 16px;
+    border: 1.5px solid var(--rule);
+    border-radius: 14px;
+    background: var(--surface);
+    box-shadow: var(--shadow-sm);
+}
+
+.option:hover {
+    border-color: var(--sky-200);
+    background: var(--sky-50);
+}
+
+.option-key {
+    width: 34px;
+    height: 34px;
+    border: 1.5px solid var(--sky-200);
+    background: var(--sky-50);
+    color: var(--title);
+    font-family: var(--sans);
+    font-size: .8rem;
+    font-weight: 800;
+}
+
+.option:hover .option-key {
+    border-color: var(--tile);
+    background: var(--tile);
+    color: #fff;
+}
+
+.option.correct {
+    border-color: var(--good);
+    background: var(--good-soft);
+}
+
+.option.wrong {
+    border-color: var(--bad);
+    background: var(--bad-soft);
+}
+
+.option.correct .option-key,
+.option.wrong .option-key {
+    color: #fff;
+}
+
+body.dark-mode .option.correct .option-key,
+body.dark-mode .option.wrong .option-key {
+    color: var(--navy-900);
+}
+
+.option-feedback {
+    font-family: var(--sans);
+    font-size: .72rem;
+    font-weight: 800;
+}
+
+.result-box {
+    margin-top: 8px;
+    padding: 32px clamp(20px, 4vw, 40px);
+    border: 1px solid var(--rule);
+    border-radius: var(--r-lg);
+    background: var(--card-glow), var(--surface);
+    box-shadow: var(--shadow);
+}
+
+.result-score {
+    color: var(--title);
+    font-family: var(--sans);
+    font-size: clamp(3.5rem, 10vw, 6rem);
+    font-weight: 800;
+    font-variation-settings: normal;
+    letter-spacing: -.05em;
+}
+
+.result-msg {
+    color: var(--ink-2);
+    font-family: var(--sans);
+    font-size: 1.15rem;
+    font-style: normal;
+    font-weight: 600;
+}
+
+.share-card-canvas {
+    border-radius: var(--r-sm);
+    box-shadow: var(--shadow-sm);
+}
+
+.share-card-caption {
+    font-family: var(--sans);
+    font-weight: 700;
+    letter-spacing: .06em;
+}
