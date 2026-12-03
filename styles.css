@@ -4587,3 +4587,35 @@ body.dark-mode .option.wrong .option-key {
 .footer-modules a:focus-visible {
     color: #fff;
 }
+
+/* ---------- Dark mode details ---------- */
+
+body.dark-mode .block-head::after {
+    opacity: .3;
+}
+
+body.dark-mode .demo-notice {
+    border-color: rgba(255, 198, 41, .28);
+    color: #f1e3b5;
+}
+
+body.dark-mode .demo-notice::before {
+    background: var(--gold-400);
+}
+
+body.dark-mode .footer {
+    border-top: 1px solid var(--rule);
+}
+
+body.dark-mode .notification {
+    outline: 1px solid rgba(255, 255, 255, .12);
+}
+
+/* ---------- Motion tweaks ---------- */
+
+@media (prefers-reduced-motion: no-preference) {
+    /* The kicker now carries an icon, not a growing rule */
+    .kicker::before {
+        animation: none;
+    }
+}
