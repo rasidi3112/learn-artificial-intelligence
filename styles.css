@@ -4473,3 +4473,117 @@ body.dark-mode .option.wrong .option-key {
 .notification.warning {
     border-color: var(--gold-400);
 }
+
+/* ---------- Footer ---------- */
+
+.footer {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    border-top: 0;
+    background: var(--navy-900);
+    color: #c9d6f2;
+}
+
+.footer::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background:
+        linear-gradient(90deg, rgba(6, 24, 74, 1) 0%, rgba(6, 24, 74, .96) 55%, rgba(6, 24, 74, .55) 100%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 240'%3E%3Cpath d='M70 60L210 36M70 60L210 92M70 60L210 148M70 60L210 204M70 120L210 36M70 120L210 92M70 120L210 148M70 120L210 204M70 180L210 36M70 180L210 92M70 180L210 148M70 180L210 204M210 36L350 80M210 36L350 160M210 92L350 80M210 92L350 160M210 148L350 80M210 148L350 160M210 204L350 80M210 204L350 160' fill='none' stroke='%23ffffff' stroke-opacity='.16' stroke-width='1.2'/%3E%3Cg fill='%230a2463' stroke='%23ffffff' stroke-opacity='.3' stroke-width='1.5'%3E%3Ccircle cx='70' cy='60' r='8'/%3E%3Ccircle cx='70' cy='180' r='8'/%3E%3Ccircle cx='210' cy='92' r='8'/%3E%3Ccircle cx='210' cy='204' r='8'/%3E%3Ccircle cx='350' cy='160' r='10'/%3E%3C/g%3E%3Ccircle cx='70' cy='120' r='8' fill='%23f7b500'/%3E%3Ccircle cx='210' cy='36' r='8' fill='%231a4fc2'/%3E%3Ccircle cx='210' cy='148' r='8' fill='%23f7b500' fill-opacity='.7'/%3E%3Ccircle cx='350' cy='80' r='10' fill='%23f7b500'/%3E%3C/svg%3E") right 24px top 40px / auto 260px no-repeat;
+    pointer-events: none;
+}
+
+[dir="rtl"] .footer::before {
+    transform: scaleX(-1);
+}
+
+.footer :focus-visible {
+    outline-color: var(--gold-400);
+}
+
+.footer-inner {
+    gap: 32px 64px;
+    padding: 56px var(--gutter) 0;
+}
+
+/* Author first, then the quote as a gold tagline */
+.footer-quote {
+    display: flex;
+    flex-direction: column-reverse;
+}
+
+.footer-quote p {
+    max-width: 24em;
+    margin-top: 18px;
+    color: var(--gold-400);
+    font-family: var(--sans);
+    font-size: clamp(1.1rem, 2vw, 1.35rem);
+    font-style: normal;
+    font-weight: 700;
+    letter-spacing: -.01em;
+    line-height: 1.45;
+}
+
+.footer-author {
+    gap: 14px;
+    margin-top: 0;
+    color: #fff;
+    font-family: var(--sans);
+    font-size: 1.15rem;
+    font-weight: 800;
+    letter-spacing: -.01em;
+}
+
+.footer-author::before {
+    width: 52px;
+    height: 52px;
+    border: 2px solid var(--gold-500);
+    border-radius: 50%;
+    background: var(--navy-800) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='8' r='5'/%3E%3Cpath d='M20 21a8 8 0 0 0-16 0'/%3E%3C/svg%3E") center / 24px no-repeat;
+}
+
+.footer-info {
+    align-content: start;
+    gap: 8px;
+    color: #c9d6f2;
+    font-size: .92rem;
+}
+
+.footer-info strong {
+    color: #fff;
+    font-weight: 700;
+}
+
+.footer-small {
+    color: #8ea2cc;
+    font-family: var(--sans);
+    font-size: .8rem;
+}
+
+.footer-modules {
+    padding: 26px 0 30px;
+    border-top: 1px solid rgba(255, 255, 255, .1);
+    color: #8ea2cc;
+    font-size: .88rem;
+}
+
+.footer-modules ol {
+    gap: 8px 28px;
+}
+
+.footer-modules li::marker {
+    color: var(--gold-400);
+    font-weight: 700;
+}
+
+.footer-modules a {
+    color: #c9d6f2;
+}
+
+.footer-modules a:hover,
+.footer-modules a:focus-visible {
+    color: #fff;
+}
