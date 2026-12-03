@@ -3200,3 +3200,56 @@ h4 {
         scroll-margin-top: calc(var(--header-h) + 20px);
     }
 }
+
+/* ---------- Buttons ---------- */
+
+.btn-primary,
+.btn-secondary {
+    gap: .55em;
+    min-height: 48px;
+    padding: 0 24px;
+    border: 2px solid transparent;
+    border-radius: 999px;
+    font-size: .94rem;
+    font-weight: 700;
+    transition: background .15s, color .15s, border-color .15s, box-shadow .15s, transform .15s;
+}
+
+.btn-primary {
+    background: var(--gold-500);
+    color: var(--navy-900);
+    box-shadow: 0 8px 20px rgba(247, 181, 0, .32);
+}
+
+.btn-primary:hover {
+    border-color: transparent;
+    background: var(--gold-400);
+    color: var(--navy-900);
+    box-shadow: 0 12px 24px rgba(247, 181, 0, .38);
+}
+
+.btn-secondary {
+    border-color: var(--title);
+    background: transparent;
+    color: var(--title);
+}
+
+.btn-secondary:hover {
+    border-color: var(--title);
+    background: var(--sky-50);
+    color: var(--title);
+    box-shadow: var(--shadow-sm);
+}
+
+.btn-link {
+    color: var(--link);
+    font-weight: 700;
+}
+
+.btn-link span:first-child {
+    border-bottom-color: transparent;
+}
+
+.btn-link:hover span:first-child {
+    border-color: currentColor;
+}
