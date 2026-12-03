@@ -3506,3 +3506,247 @@ h4 {
     letter-spacing: 0;
     text-transform: none;
 }
+
+/* ---------- Sections: banner-card heads ---------- */
+
+.block {
+    padding-top: 48px;
+}
+
+.block-head,
+.motion-reveal .block-head {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    align-items: center;
+    min-height: 140px;
+    margin-bottom: 28px;
+    padding: 30px clamp(20px, 3.4vw, 44px);
+    border: 1px solid var(--rule);
+    border-radius: var(--r-lg);
+    background: linear-gradient(90deg, var(--surface) 42%, var(--sky-100));
+    box-shadow: var(--shadow-sm);
+}
+
+/* A neural network drawn where the banner photo would be */
+.block-head::after {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    bottom: 0;
+    inset-inline-end: 0;
+    width: min(46%, 460px);
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 240'%3E%3Cpath d='M70 60L210 36M70 60L210 92M70 60L210 148M70 60L210 204M70 120L210 36M70 120L210 92M70 120L210 148M70 120L210 204M70 180L210 36M70 180L210 92M70 180L210 148M70 180L210 204M210 36L350 80M210 36L350 160M210 92L350 80M210 92L350 160M210 148L350 80M210 148L350 160M210 204L350 80M210 204L350 160' fill='none' stroke='%23cfe2f7' stroke-width='1.5'/%3E%3Cg fill='%23fff' stroke='%23b9d3f0' stroke-width='2'%3E%3Ccircle cx='70' cy='60' r='9'/%3E%3Ccircle cx='70' cy='180' r='9'/%3E%3Ccircle cx='210' cy='92' r='9'/%3E%3Ccircle cx='210' cy='204' r='9'/%3E%3Ccircle cx='350' cy='160' r='11'/%3E%3C/g%3E%3Ccircle cx='70' cy='120' r='9' fill='%23f7b500'/%3E%3Ccircle cx='210' cy='36' r='9' fill='%230a2463'/%3E%3Ccircle cx='210' cy='148' r='9' fill='%231a4fc2'/%3E%3Ccircle cx='350' cy='80' r='11' fill='%23f7b500'/%3E%3C/svg%3E") right 28px center / auto 84% no-repeat;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 45%);
+    mask-image: linear-gradient(90deg, transparent, #000 45%);
+    pointer-events: none;
+}
+
+[dir="rtl"] .block-head::after {
+    transform: scaleX(-1);
+}
+
+.motion-reveal .block-head::before {
+    display: none;
+}
+
+.section-title {
+    color: var(--title);
+    font-family: var(--sans);
+    font-size: clamp(1.6rem, 3vw, 2.25rem);
+    font-weight: 800;
+    font-variation-settings: normal;
+    letter-spacing: -.03em;
+}
+
+.section-title::before {
+    content: '';
+    display: block;
+    width: 48px;
+    height: 6px;
+    margin-bottom: 14px;
+    border-radius: 999px;
+    background: var(--gold-500);
+}
+
+.block-note {
+    color: var(--muted);
+    font-family: var(--sans);
+    font-size: .85rem;
+    font-weight: 600;
+    letter-spacing: 0;
+}
+
+.card {
+    border-radius: var(--r);
+    box-shadow: var(--shadow-sm);
+}
+
+.demo-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 22px;
+    padding: 14px 18px;
+    border: 1px solid #f3dd96;
+    border-radius: 14px;
+    background: var(--gold-100);
+    color: #5a4a1a;
+    font-size: .86rem;
+    line-height: 1.55;
+}
+
+.demo-notice::before {
+    content: '';
+    flex: none;
+    width: 18px;
+    height: 18px;
+    margin-top: 1px;
+    background: #8a6a00;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M12 16v-4'/%3E%3Cpath d='M12 8h.01'/%3E%3C/svg%3E") center / contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M12 16v-4'/%3E%3Cpath d='M12 8h.01'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.empty-state {
+    padding: 30px 24px;
+    border: 1.5px dashed var(--sky-200);
+    border-radius: var(--r);
+    background: var(--sky-50);
+    color: var(--muted);
+    font-family: var(--sans);
+    font-size: .98rem;
+    font-style: normal;
+    font-weight: 600;
+    text-align: center;
+}
+
+.leaderboard-table td.empty-state {
+    border: 0;
+    border-radius: 0;
+    background: none;
+    text-align: start;
+}
+
+/* ---------- Dashboard ---------- */
+
+.dashboard-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    border: 0;
+}
+
+.dashboard-grid > .stat-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 20px;
+    border: 1px solid var(--rule);
+    border-radius: var(--r);
+    background: var(--card-glow), var(--surface);
+    box-shadow: var(--shadow-sm);
+}
+
+/* Navy tile with a gold icon, and the gold dot on its corner */
+.dashboard-grid > .stat-card::before {
+    content: '';
+    width: 52px;
+    height: 52px;
+    margin-bottom: 12px;
+    border-radius: 14px;
+    background: var(--tile) var(--stat-icon) center / 26px no-repeat;
+}
+
+.dashboard-grid > .stat-card::after {
+    content: '';
+    position: absolute;
+    top: 62px;
+    inset-inline-start: 62px;
+    width: 14px;
+    height: 14px;
+    border: 3px solid var(--surface);
+    border-radius: 50%;
+    background: var(--gold-500);
+}
+
+.dashboard-grid > .stat-card:nth-child(1) { --stat-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffc629' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='m9 12 2 2 4-4'/%3E%3C/svg%3E"); }
+.dashboard-grid > .stat-card:nth-child(2) { --stat-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffc629' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Ccircle cx='12' cy='12' r='6'/%3E%3Ccircle cx='12' cy='12' r='2'/%3E%3C/svg%3E"); }
+.dashboard-grid > .stat-card:nth-child(3) { --stat-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffc629' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z'/%3E%3C/svg%3E"); }
+.dashboard-grid > .stat-card:nth-child(4) { --stat-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffc629' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z'/%3E%3C/svg%3E"); }
+
+.stat-label {
+    color: var(--muted);
+    font-family: var(--sans);
+    font-size: .82rem;
+    font-weight: 700;
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+.stat-value {
+    margin-top: 0;
+    color: var(--title);
+    font-family: var(--sans);
+    font-size: clamp(1.8rem, 3vw, 2.25rem);
+    font-weight: 800;
+    font-variation-settings: normal;
+    letter-spacing: -.03em;
+}
+
+.progress-section {
+    padding-top: 22px;
+}
+
+.progress-header h3 {
+    color: var(--title);
+    font-size: .9rem;
+    font-weight: 700;
+}
+
+.progress-header span {
+    color: var(--title);
+    font-family: var(--sans);
+    font-size: .85rem;
+    font-weight: 800;
+}
+
+.progress-bar {
+    height: 10px;
+    border-radius: 999px;
+    background: var(--sky-100);
+}
+
+.progress-fill {
+    border-radius: inherit;
+    background: linear-gradient(90deg, var(--gold-500), var(--gold-400));
+}
+
+/* ---------- Search ---------- */
+
+.search-input {
+    height: 48px;
+    padding: 0 16px;
+    border: 1.5px solid var(--rule);
+    border-radius: var(--r-sm);
+    background: var(--surface);
+}
+
+.search-input:focus {
+    border-color: var(--focus);
+}
+
+.search-box .btn-secondary {
+    min-height: 48px;
+    padding: 0 22px;
+    border-color: var(--tile);
+    border-radius: var(--r-sm);
+    background: var(--tile);
+    color: #fff;
+}
+
+.search-box .btn-secondary:hover {
+    border-color: var(--tile-hover);
+    background: var(--tile-hover);
+    color: #fff;
+}
