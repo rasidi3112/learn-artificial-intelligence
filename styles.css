@@ -3253,3 +3253,256 @@ h4 {
 .btn-link:hover span:first-child {
     border-color: currentColor;
 }
+
+/* ---------- Hero ---------- */
+
+.hero {
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+    grid-template-areas:
+        "text figure"
+        "facts figure";
+    gap: 32px 56px;
+    padding: clamp(32px, 4.5vw, 60px) 0 clamp(44px, 6vw, 72px);
+}
+
+/* Full-bleed sky background behind the centred hero */
+.hero::before {
+    content: '';
+    position: absolute;
+    z-index: -2;
+    top: 0;
+    bottom: 0;
+    left: calc(50% - 50vw);
+    right: calc(50% - 50vw);
+    background: var(--hero-bg);
+    pointer-events: none;
+}
+
+.hero-text {
+    align-self: center;
+}
+
+.kicker {
+    display: inline-flex;
+    gap: 8px;
+    margin-bottom: 20px;
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: var(--gold-500);
+    color: var(--navy-900);
+    font-family: var(--sans);
+    font-size: .75rem;
+    font-weight: 800;
+    letter-spacing: .06em;
+    box-shadow: 0 6px 16px rgba(247, 181, 0, .25);
+}
+
+.kicker::before {
+    width: 17px;
+    height: 17px;
+    background: currentColor;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z'/%3E%3Cpath d='M22 10v6'/%3E%3Cpath d='M6 12.5V16a6 3 0 0 0 12 0v-3.5'/%3E%3C/svg%3E") center / contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z'/%3E%3Cpath d='M22 10v6'/%3E%3Cpath d='M6 12.5V16a6 3 0 0 0 12 0v-3.5'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.hero-title {
+    max-width: 13.5em;
+    color: var(--title);
+    font-family: var(--sans);
+    font-size: clamp(2.3rem, 4.4vw, 3.75rem);
+    font-weight: 800;
+    font-variation-settings: normal;
+    letter-spacing: -.04em;
+    line-height: 1.06;
+}
+
+.hero-lede {
+    max-width: 34em;
+    margin-top: 20px;
+    color: var(--ink-2);
+    font-family: var(--sans);
+    font-size: clamp(1rem, 1.3vw, 1.075rem);
+    line-height: 1.7;
+}
+
+.hero-actions {
+    gap: 12px 14px;
+    margin-top: 30px;
+}
+
+.hero-actions .btn-primary {
+    min-height: 54px;
+    padding: 0 28px;
+    font-size: 1rem;
+}
+
+.hero-actions .btn-primary::after {
+    content: '';
+    width: 18px;
+    height: 18px;
+    background: currentColor;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14'/%3E%3Cpath d='m12 5 7 7-7 7'/%3E%3C/svg%3E") center / contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14'/%3E%3Cpath d='m12 5 7 7-7 7'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+[dir="rtl"] .hero-actions .btn-primary::after {
+    transform: scaleX(-1);
+}
+
+.hero-actions button.btn-link {
+    justify-content: center;
+    min-height: 54px;
+    padding: 0 24px;
+    border: 2px solid var(--title);
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--surface) 90%, transparent);
+    color: var(--title);
+    font-size: 1rem;
+    transition: background .15s, box-shadow .15s;
+}
+
+.hero-actions button.btn-link:hover {
+    background: var(--surface);
+    box-shadow: var(--shadow-sm);
+}
+
+.hero-actions button.btn-link span:first-child {
+    border-bottom: 0;
+}
+
+/* Fig. 1 sits in a white card where the photo would be */
+.hero-figure,
+.motion-ready .hero-figure {
+    align-self: center;
+    padding: 28px 26px 20px;
+    border: 1px solid var(--rule);
+    border-radius: var(--r-lg);
+    background: color-mix(in srgb, var(--surface) 94%, transparent);
+    box-shadow: var(--shadow-lg);
+}
+
+.motion-ready .hero-figure.is-tilting,
+.motion-ready body.dark-mode .hero-figure.is-tilting {
+    box-shadow: 0 30px 70px -24px rgba(10, 36, 99, .42);
+}
+
+.hero-figure::after {
+    border-radius: inherit;
+}
+
+.neuron {
+    color: var(--title);
+}
+
+.neuron .sum,
+.neuron .out,
+.neuron .curve {
+    stroke: var(--gold-500);
+}
+
+.neuron .sum {
+    stroke-width: 1.6;
+}
+
+.neuron .curve {
+    stroke-width: 2.2;
+}
+
+.neuron-labels text {
+    fill: var(--title);
+    font-family: var(--sans);
+    font-weight: 600;
+}
+
+.neuron-labels .sigma,
+.neuron-labels .out-label {
+    fill: var(--link);
+    font-weight: 800;
+}
+
+.neuron-labels .tiny {
+    fill: var(--muted);
+}
+
+.neuron-axis text {
+    fill: var(--muted);
+    font-family: var(--sans);
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: .1em;
+}
+
+.hero-figure figcaption {
+    border-top-color: var(--rule);
+    color: var(--muted);
+    font-family: var(--sans);
+    font-size: .85rem;
+    font-style: normal;
+}
+
+/* Course figures as a white panel with round navy icons */
+.hero-facts {
+    align-self: start;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    padding: 6px;
+    border: 0;
+    border-radius: var(--r);
+    background: var(--surface);
+    box-shadow: var(--shadow-lg);
+}
+
+.hero-facts > div:nth-child(n) {
+    position: relative;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    padding: 16px 8px 14px;
+    border: 0;
+    text-align: center;
+}
+
+.hero-facts > div::before {
+    content: '';
+    order: -1;
+    width: 52px;
+    height: 52px;
+    margin-bottom: 8px;
+    border-radius: 50%;
+    background: var(--tile) var(--fact-icon) center / 26px no-repeat;
+    box-shadow: 0 6px 14px rgba(10, 36, 99, .25);
+}
+
+.hero-facts > div + div::after {
+    content: '';
+    position: absolute;
+    top: 18%;
+    bottom: 18%;
+    inset-inline-start: 0;
+    width: 1px;
+    background: var(--rule);
+}
+
+.hero-facts > div:nth-child(1) { --fact-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffc629' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 7v14'/%3E%3Cpath d='M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z'/%3E%3C/svg%3E"); }
+.hero-facts > div:nth-child(2) { --fact-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffc629' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3'/%3E%3Cpath d='M12 17h.01'/%3E%3C/svg%3E"); }
+.hero-facts > div:nth-child(3) { --fact-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffc629' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M12 6v6l4 2'/%3E%3C/svg%3E"); }
+.hero-facts > div:nth-child(4) { --fact-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffc629' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 8 6 6'/%3E%3Cpath d='m4 14 6-6 2-3'/%3E%3Cpath d='M2 5h12'/%3E%3Cpath d='M7 2h1'/%3E%3Cpath d='m22 22-5-10-5 10'/%3E%3Cpath d='M14 18h6'/%3E%3C/svg%3E"); }
+
+.hero-facts dd {
+    order: 0;
+    color: var(--title);
+    font-family: var(--sans);
+    font-size: clamp(1.4rem, 2.2vw, 1.75rem);
+    font-weight: 800;
+    font-variation-settings: normal;
+    letter-spacing: -.02em;
+}
+
+.hero-facts dt {
+    order: 1;
+    color: var(--muted);
+    font-family: var(--sans);
+    font-size: .8rem;
+    font-weight: 600;
+    letter-spacing: 0;
+    text-transform: none;
+}
