@@ -2889,3 +2889,314 @@ body.dark-mode .badge-card::after {
         display: none;
     }
 }
+
+/* ==========================================================================
+   Navy & gold skin
+   A white sticky header that carries the tabs, a sky-blue hero, section
+   heads as banner cards, white cards with navy icon tiles and a gold dot,
+   gold pill buttons and a navy footer. It comes last so it overrides the
+   base rules above without !important; the content is unchanged.
+   ========================================================================== */
+
+body {
+    --card-glow: radial-gradient(circle 120px at calc(100% + 18px) -18px, var(--gold-100), transparent 75%);
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    letter-spacing: -.025em;
+}
+
+::selection {
+    background: var(--gold-400);
+    color: var(--navy-900);
+}
+
+:focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 2px;
+}
+
+.skip-link {
+    border-radius: 10px;
+    background: var(--navy-800);
+    color: #fff;
+    font-weight: 700;
+}
+
+.scroll-progress {
+    height: 3px;
+    background: var(--gold-500);
+}
+
+/* ---------- Header: wordmark, tabs and controls in one bar ---------- */
+
+.masthead {
+    position: sticky;
+    top: 0;
+    z-index: 60;
+    border-bottom: 1px solid var(--rule);
+    background: color-mix(in srgb, var(--paper) 94%, transparent);
+    -webkit-backdrop-filter: saturate(1.4) blur(10px);
+    backdrop-filter: saturate(1.4) blur(10px);
+    box-shadow: 0 1px 2px rgba(10, 36, 99, .04);
+}
+
+.masthead-inner {
+    flex-wrap: wrap;
+    gap: 0 16px;
+    min-height: var(--header-h);
+    padding: 0 var(--gutter);
+}
+
+.wordmark {
+    order: 1;
+    gap: 14px;
+    min-width: 0;
+    padding-block: 12px;
+    color: var(--title);
+}
+
+.wordmark-mark {
+    flex: none;
+    width: 46px;
+    height: 46px;
+    padding: 0 0 2px;
+    border-radius: 14px;
+    background: var(--tile);
+    color: var(--gold-400);
+    font-family: var(--sans);
+    font-size: 26px;
+    font-style: normal;
+    font-weight: 800;
+    box-shadow: 0 6px 14px rgba(10, 36, 99, .22);
+}
+
+.wordmark-mark::after {
+    top: auto;
+    right: auto;
+    bottom: -4px;
+    inset-inline-end: -4px;
+    width: 14px;
+    height: 14px;
+    border: 3px solid var(--paper);
+    border-radius: 50%;
+    background: var(--gold-500);
+}
+
+.wordmark-text {
+    display: grid;
+    min-width: 0;
+    padding-inline-start: 14px;
+    border-inline-start: 1px solid var(--rule);
+    line-height: 1.25;
+}
+
+.wordmark-name {
+    color: var(--title);
+    font-family: var(--sans);
+    font-size: 1.05rem;
+    font-weight: 800;
+    letter-spacing: -.02em;
+    white-space: nowrap;
+}
+
+.wordmark-sub {
+    overflow: hidden;
+    color: var(--muted);
+    font-size: .74rem;
+    font-weight: 600;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* Below 1240px the tabs take a second row of the header */
+.nav-wrap {
+    position: static;
+    order: 3;
+    flex: 1 0 100%;
+    min-width: 0;
+    margin: 0 calc(var(--gutter) * -1);
+    padding: 0 var(--gutter);
+    border-top: 1px solid var(--rule);
+    border-bottom: 0;
+    background: none;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+}
+
+.nav-tabs {
+    gap: 2px;
+}
+
+.nav-tab {
+    padding: 13px 11px 12px;
+    color: var(--ink-2);
+    font-size: .9rem;
+    font-weight: 600;
+}
+
+.nav-tab::after {
+    inset-inline: 11px;
+    bottom: 0;
+    height: 3px;
+    border-radius: 3px;
+    background: var(--gold-500);
+}
+
+.nav-tab:hover,
+.nav-tab.active {
+    color: var(--title);
+}
+
+.header-controls {
+    order: 2;
+    gap: 8px;
+    margin-inline-start: auto;
+}
+
+.lang-selector {
+    height: 42px;
+    padding-inline: 12px 8px;
+    border: 1.5px solid var(--rule);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--title);
+}
+
+.lang-selector:hover {
+    border-color: var(--sky-200);
+}
+
+.lang-selector:focus-within {
+    border-color: var(--focus);
+}
+
+.lang-select {
+    max-width: 128px;
+    font-size: .84rem;
+    font-weight: 600;
+}
+
+.icon-btn {
+    width: 42px;
+    height: 42px;
+    border: 0;
+    background: var(--sky-100);
+    color: var(--title);
+}
+
+.icon-btn:hover {
+    background: var(--sky-200);
+    color: var(--title);
+}
+
+.notif-badge {
+    top: -3px;
+    inset-inline-end: -3px;
+    min-width: 19px;
+    height: 19px;
+    border: 2px solid var(--paper);
+    border-radius: 10px;
+    background: var(--gold-500);
+    color: var(--navy-900);
+    font-family: var(--sans);
+    font-weight: 800;
+}
+
+.user-badge {
+    gap: 10px;
+    height: 46px;
+    margin-inline-start: 4px;
+    padding-inline: 16px 8px;
+    border: 0;
+    border-radius: 12px;
+    background: var(--tile);
+    color: #fff;
+    font-size: .9rem;
+    font-weight: 700;
+    box-shadow: 0 8px 18px rgba(10, 36, 99, .2);
+}
+
+.user-badge::before {
+    content: '';
+    flex: none;
+    width: 18px;
+    height: 18px;
+    background: currentColor;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='8' r='5'/%3E%3Cpath d='M20 21a8 8 0 0 0-16 0'/%3E%3C/svg%3E") center / contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='8' r='5'/%3E%3Cpath d='M20 21a8 8 0 0 0-16 0'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.user-badge:hover {
+    background: var(--tile-hover);
+    color: #fff;
+}
+
+.level-tag,
+.user-badge:hover .level-tag {
+    padding: 5px 10px;
+    border-radius: 8px;
+    background: var(--gold-500);
+    color: var(--navy-900);
+    font-family: var(--sans);
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: 0;
+}
+
+@media (min-width: 1240px) {
+    .masthead-inner {
+        flex-wrap: nowrap;
+        gap: 0 14px;
+    }
+
+    .nav-wrap {
+        order: 2;
+        flex: 0 1 auto;
+        margin: 0;
+        margin-inline-start: auto;
+        padding: 0;
+        border-top: 0;
+    }
+
+    .nav-tab {
+        padding: 8px 10px;
+    }
+
+    .nav-tab::after {
+        inset-inline: 10px;
+    }
+
+    .header-controls {
+        order: 3;
+        gap: 6px;
+        margin-inline-start: 4px;
+    }
+
+    .lang-select {
+        max-width: 118px;
+    }
+
+    .icon-btn {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+/* The sticky header covers the top of a tab panel scrolled into view */
+.tab-content {
+    scroll-margin-top: 140px;
+}
+
+@media (min-width: 1240px) {
+    .tab-content {
+        scroll-margin-top: calc(var(--header-h) + 20px);
+    }
+}
