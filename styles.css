@@ -4273,3 +4273,203 @@ body.dark-mode .option.wrong .option-key {
     font-style: normal;
     font-weight: 500;
 }
+
+/* ---------- Dialogs and the reading view ---------- */
+
+.modal {
+    background: rgba(4, 18, 58, .5);
+}
+
+.modal-content {
+    padding: 34px 32px 28px;
+    border: 1px solid var(--rule);
+    border-radius: var(--r-lg);
+    background: var(--surface);
+    box-shadow: var(--shadow-lg);
+}
+
+.modal-close {
+    background: var(--sky-100);
+    color: var(--title);
+}
+
+.modal-close:hover {
+    border-color: transparent;
+    background: var(--sky-200);
+    color: var(--title);
+}
+
+.modal-title {
+    color: var(--title);
+    font-family: var(--sans);
+    font-size: 1.5rem;
+    font-weight: 800;
+    font-variation-settings: normal;
+    letter-spacing: -.025em;
+}
+
+.form-label {
+    color: var(--title);
+    font-family: var(--sans);
+    font-size: .85rem;
+    font-weight: 700;
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+.form-input,
+.form-textarea {
+    min-height: 50px;
+    border: 1.5px solid var(--rule);
+    border-radius: var(--r-sm);
+    background: var(--sky-50);
+}
+
+.form-textarea {
+    font-family: var(--sans);
+    font-size: 1rem;
+}
+
+.form-input:focus,
+.form-textarea:focus {
+    border-color: var(--focus);
+    background: var(--surface);
+}
+
+.profile-facts {
+    gap: 10px;
+    border: 0;
+}
+
+.profile-facts > div,
+.profile-facts > div + div {
+    padding: 14px;
+    border: 1px solid var(--rule);
+    border-radius: 14px;
+    background: var(--sky-50);
+}
+
+.profile-facts dt {
+    color: var(--muted);
+    font-family: var(--sans);
+    font-size: .74rem;
+    font-weight: 700;
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+.profile-facts dd {
+    color: var(--title);
+    font-family: var(--sans);
+    font-size: 1.5rem;
+    font-weight: 800;
+    font-variation-settings: normal;
+}
+
+.lesson-kicker {
+    display: inline-flex;
+    padding: 6px 13px;
+    border-radius: 999px;
+    background: var(--gold-500);
+    color: var(--navy-900);
+    font-family: var(--sans);
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: .08em;
+}
+
+.lesson-modal-title {
+    color: var(--title);
+    font-family: var(--sans);
+    font-size: clamp(1.9rem, 4.4vw, 2.8rem);
+    font-weight: 800;
+    letter-spacing: -.035em;
+    line-height: 1.1;
+}
+
+.lesson-modal-desc {
+    color: var(--ink-2);
+    font-family: var(--sans);
+    font-size: 1.08rem;
+    font-style: normal;
+}
+
+.lesson-meta-pills {
+    gap: 8px;
+}
+
+.lesson-pill {
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: var(--sky-100);
+    color: var(--title);
+    font-family: var(--sans);
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+.lesson-pill.completed {
+    background: var(--good-soft);
+    color: var(--good);
+}
+
+.lesson-section-title {
+    align-items: center;
+    color: var(--title);
+    font-family: var(--sans);
+    font-size: 1.3rem;
+    font-weight: 800;
+    letter-spacing: -.02em;
+}
+
+.lesson-section-num {
+    display: inline-grid;
+    min-width: 34px;
+    height: 34px;
+    place-items: center;
+    padding: 0 6px;
+    border-radius: 10px;
+    background: var(--tile);
+    color: var(--gold-400);
+    font-family: var(--sans);
+    font-size: .8rem;
+    font-weight: 800;
+}
+
+.lesson-section-content {
+    font-family: var(--sans);
+    font-size: 1.05rem;
+    line-height: 1.75;
+}
+
+.lesson-section:first-child .lesson-section-content::first-letter {
+    color: var(--title);
+    font-size: 3.6em;
+    font-weight: 800;
+}
+
+/* ---------- Toasts ---------- */
+
+.notification {
+    padding: 13px 18px;
+    border-inline-start: 4px solid var(--sky-200);
+    border-radius: var(--r-sm);
+    background: var(--navy-900);
+    color: #fff;
+    font-weight: 600;
+    box-shadow: var(--shadow-lg);
+}
+
+.notification.success {
+    border-color: #5fd08b;
+}
+
+.notification.error {
+    border-color: #ff8a80;
+}
+
+.notification.warning {
+    border-color: var(--gold-400);
+}
