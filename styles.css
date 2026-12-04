@@ -4619,3 +4619,133 @@ body.dark-mode .notification {
         animation: none;
     }
 }
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 960px) {
+    .hero {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "text"
+            "figure"
+            "facts";
+        gap: 32px;
+    }
+}
+
+@media (max-width: 860px) {
+    .dashboard-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 720px) {
+    :root {
+        --header-h: 64px;
+    }
+
+    .wordmark {
+        padding-block: 10px;
+    }
+
+    .wordmark-mark {
+        width: 40px;
+        height: 40px;
+        border-radius: 12px;
+        font-size: 22px;
+    }
+
+    .wordmark-text {
+        display: none;
+    }
+
+    .header-controls {
+        gap: 6px;
+    }
+
+    .lang-selector {
+        height: 38px;
+        padding-inline: 10px 4px;
+    }
+
+    .lang-select {
+        max-width: 84px;
+    }
+
+    .icon-btn {
+        width: 38px;
+        height: 38px;
+    }
+
+    .user-badge {
+        height: 40px;
+        gap: 6px;
+        margin-inline-start: 0;
+        padding-inline: 10px 6px;
+    }
+
+    .hero-actions .btn-primary,
+    .hero-actions button.btn-link {
+        flex: 1 1 200px;
+    }
+
+    .hero-facts {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero-facts > div:nth-child(n) {
+        padding: 14px 8px;
+        border-top: 0;
+    }
+
+    .hero-facts > div:nth-child(3)::after {
+        display: none;
+    }
+
+    .dashboard-grid {
+        gap: 12px;
+    }
+
+    .dashboard-grid > .stat-card:nth-child(n) {
+        padding: 18px;
+        border: 1px solid var(--rule);
+    }
+
+    .dashboard-grid > .stat-card::after {
+        top: 60px;
+        inset-inline-start: 60px;
+    }
+
+    .block-head,
+    .motion-reveal .block-head {
+        min-height: 0;
+        padding: 24px 20px;
+        border-radius: var(--r);
+    }
+
+    .block-head::after {
+        width: 62%;
+        opacity: .3;
+    }
+
+    .lessons-grid {
+        gap: 14px;
+    }
+
+    .modal-content {
+        padding: 30px 20px 24px;
+        border-inline: 0;
+        border-bottom: 0;
+        border-radius: var(--r-lg) var(--r-lg) 0 0;
+    }
+
+    .modal-reader .modal-content {
+        border-radius: 0;
+    }
+}
+
+@media (max-width: 400px) {
+    .user-badge::before {
+        display: none;
+    }
+}
