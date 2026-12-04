@@ -3157,9 +3157,11 @@ h4 {
         gap: 0 14px;
     }
 
+    /* The tabs and controls keep their width in every language; the
+       wordmark's subtitle gives way first, with an ellipsis */
     .nav-wrap {
         order: 2;
-        flex: 0 1 auto;
+        flex: none;
         margin: 0;
         margin-inline-start: auto;
         padding: 0;
@@ -3167,15 +3169,16 @@ h4 {
     }
 
     .nav-tab {
-        padding: 8px 10px;
+        padding: 8px;
     }
 
     .nav-tab::after {
-        inset-inline: 10px;
+        inset-inline: 8px;
     }
 
     .header-controls {
         order: 3;
+        flex: none;
         gap: 6px;
         margin-inline-start: 4px;
     }
@@ -3570,12 +3573,18 @@ h4 {
     background: var(--gold-500);
 }
 
+/* A solid label, so the banner's network art never runs through the text */
 .block-note {
-    color: var(--muted);
+    padding: 6px 14px;
+    border: 1px solid var(--rule);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--ink-2);
     font-family: var(--sans);
     font-size: .85rem;
     font-weight: 600;
     letter-spacing: 0;
+    box-shadow: var(--shadow-sm);
 }
 
 .card {

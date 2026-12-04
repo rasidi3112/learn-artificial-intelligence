@@ -10,9 +10,9 @@ Tanpa daftar akun, tanpa pelacakan, tanpa proses build. Buka link-nya dan mulai 
 &nbsp;·&nbsp; [English](README.md)
 &nbsp;·&nbsp; [Laporkan masalah](https://github.com/rasidi3112/learn-artificial-intelligence/issues)
 
-![License: MIT](https://img.shields.io/badge/license-MIT-171614?style=flat-square)
-![Bahasa](https://img.shields.io/badge/bahasa-15-a3341c?style=flat-square)
-![Dependencies](https://img.shields.io/badge/dependencies-0-171614?style=flat-square)
+![License: MIT](https://img.shields.io/badge/license-MIT-0a2463?style=flat-square)
+![Bahasa](https://img.shields.io/badge/bahasa-15-f7b500?style=flat-square)
+![Dependencies](https://img.shields.io/badge/dependencies-0-0a2463?style=flat-square)
 
 <br>
 
