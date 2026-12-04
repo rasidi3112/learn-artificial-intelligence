@@ -10,10 +10,10 @@ No sign-up, no tracking, no build step. Open the link and start reading.
 &nbsp;·&nbsp; [Bahasa Indonesia](README.id.md)
 &nbsp;·&nbsp; [Report an issue](https://github.com/rasidi3112/learn-artificial-intelligence/issues)
 
-![License: MIT](https://img.shields.io/badge/license-MIT-171614?style=flat-square)
-![Languages](https://img.shields.io/badge/languages-15-a3341c?style=flat-square)
-![Dependencies](https://img.shields.io/badge/dependencies-0-171614?style=flat-square)
-![Build step](https://img.shields.io/badge/build_step-none-171614?style=flat-square)
+![License: MIT](https://img.shields.io/badge/license-MIT-0a2463?style=flat-square)
+![Languages](https://img.shields.io/badge/languages-15-f7b500?style=flat-square)
+![Dependencies](https://img.shields.io/badge/dependencies-0-0a2463?style=flat-square)
+![Build step](https://img.shields.io/badge/build_step-none-0a2463?style=flat-square)
 
 <br>
 
@@ -52,7 +52,7 @@ It is written for students, career switchers, teachers and anyone who wants to s
 <table>
 <tr>
 <td width="50%"><img src="docs/screenshots/reading.png" alt="Reading view of module 03, Deep Learning and Neural Networks, with a drop cap and numbered sections"></td>
-<td width="50%"><img src="docs/screenshots/contents.png" alt="Learning dashboard with progress stats above a numbered list of modules"></td>
+<td width="50%"><img src="docs/screenshots/contents.png" alt="Learning dashboard with progress stats above numbered module cards"></td>
 </tr>
 <tr>
 <td><img src="docs/screenshots/quiz.png" alt="Quiz question about why accuracy misleads on a fraud dataset with few positive cases, with four lettered options"></td>
@@ -119,7 +119,7 @@ To deploy, publish the folder as-is to GitHub Pages or Netlify. `netlify.toml` i
 |---|---|
 | **Stack** | Vanilla HTML, CSS and JavaScript. No framework, bundler or runtime dependencies |
 | **Lesson pages** | `scripts/build-pages.mjs` renders one static page per module and language (225 pages), with hreflang, JSON-LD and a sitemap. The output is committed, so hosting needs no build step |
-| **Type** | Fraunces for reading and headlines, Geist for the interface, Geist Mono for metadata |
+| **Type** | Plus Jakarta Sans throughout; Fraunces, Geist and Geist Mono only on the certificate |
 | **Storage** | `localStorage` under the key `belajarAI_v2` |
 | **Security** | Strict Content Security Policy, with all user input escaped before rendering |
 | **Accessibility** | Keyboard-navigable tabs and quiz, focus-trapped dialogs, live regions, reduced-motion support |
