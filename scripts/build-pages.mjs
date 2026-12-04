@@ -222,14 +222,14 @@ ${alternates}
     <meta property="og:image" content="${SITE_URL}og-image.png">
     <meta property="og:locale" content="${lang}">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#141311" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#06184a" media="(prefers-color-scheme: dark)">
     <meta http-equiv="Content-Security-Policy"
         content="${csp}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&amp;family=Geist:wght@400..600&amp;family=Geist+Mono:wght@400;500&amp;display=swap"
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..800&amp;display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="${prefix}${PAGES_DIR}/pages.css">
 ${head}    <script type="application/ld+json">
@@ -249,7 +249,10 @@ function masthead(content, lang, pathFor, prefix, strings) {
     return `    <header class="masthead">
         <a class="wordmark" href="${prefix}${hubPath(lang)}">
             <span class="wordmark-mark" aria-hidden="true">a</span>
-            <span>${escapeHTML(t(content, lang, 'app_title'))}</span>
+            <span class="wordmark-text">
+                <span class="wordmark-name">${escapeHTML(t(content, lang, 'app_title'))}</span>
+                <small class="wordmark-sub">${escapeHTML(t(content, lang, 'hero_kicker'))}</small>
+            </span>
         </a>
 ${languageMenu(lang, pathFor, prefix, strings.language)}
     </header>`;
