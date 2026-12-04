@@ -569,7 +569,7 @@
 
 /* ---------- Narrow screens ---------- */
 
-@media (max-width: 960px) {
+@media (max-width: 1180px) {
     .pg-lab {
         grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     }
